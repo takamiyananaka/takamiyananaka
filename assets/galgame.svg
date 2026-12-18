@@ -1,0 +1,41 @@
+<svg width="420" height="236" viewBox="0 0 420 236" fill="none" xmlns="http://www.w3.org/2000/svg">
+  <defs>
+    <linearGradient id="bgG" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#21192b" stop-opacity="0.95"/>
+      <stop offset="100%" stop-color="#161421" stop-opacity="0.95"/>
+    </linearGradient>
+    <linearGradient id="borderG" x1="0" y1="0" x2="420" y2="236" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#c8a2f8" stop-opacity="0.5"/>
+      <stop offset="50%" stop-color="#ffb7c5" stop-opacity="0.25"/>
+      <stop offset="100%" stop-color="#ff8fab" stop-opacity="0.65"/>
+    </linearGradient>
+    <linearGradient id="accentG" x1="24" y1="0" x2="180" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ff8fab"/>
+      <stop offset="100%" stop-color="#ffb7c5" stop-opacity="0"/>
+    </linearGradient>
+  </defs>
+
+  <rect x="1" y="1" width="418" height="234" rx="16" fill="url(#bgG)" stroke="url(#borderG)" stroke-width="1.5"/>
+
+  <!-- 樱花点缀 -->
+  <circle cx="386" cy="28" r="3.5" fill="#ffb7c5" fill-opacity="0.35"/>
+  <circle cx="398" cy="38" r="2" fill="#ff8fab" fill-opacity="0.45"/>
+  <circle cx="374" cy="40" r="1.8" fill="#ffb7c5" fill-opacity="0.25"/>
+
+  <!-- 标题 -->
+  <text x="26" y="42" fill="#ffd6e0" font-size="17" font-weight="700" font-family="'PingFang SC', 'Microsoft YaHei', 'Hiragino Sans', -apple-system, sans-serif">🎮  Galgame</text>
+  <rect x="26" y="56" width="368" height="1.2" fill="url(#accentG)"/>
+
+  <!-- 列表内容 -->
+  <text x="26" y="92" fill="#f3e9f7" font-size="13.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">💿  HULOTTE</text>
+  <text x="148" y="92" fill="#b8a9c9" font-size="12.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">单推 &amp; 全攻略</text>
+
+  <text x="26" y="128" fill="#f3e9f7" font-size="13.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">📚  涉猎范围</text>
+  <text x="148" y="128" fill="#b8a9c9" font-size="12.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">涉猎广泛，口味不挑</text>
+
+  <text x="26" y="164" fill="#f3e9f7" font-size="13.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">🚫  避雷向</text>
+  <text x="148" y="164" fill="#b8a9c9" font-size="12.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">R18G / 恐怖 ×</text>
+
+  <text x="26" y="200" fill="#f3e9f7" font-size="13.5" font-weight="600" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">📖  最近在推</text>
+  <text x="148" y="200" fill="#b8a9c9" font-size="12.5" font-family="'PingFang SC', 'Microsoft YaHei', -apple-system, sans-serif">机翻 / AI 汉化冷门作</text>
+</svg>
