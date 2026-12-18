@@ -9,30 +9,21 @@
 
 💭 コンピュータ業界 | galgameと音ゲーが好き
 
-<details open>
-<summary>🎀 <b>关于我</b></summary>
 <br>
 
 <p align="center">
   <img src="./assets/rhythm.svg" width="48%" alt="Rhythm Game">&nbsp;&nbsp;<img src="./assets/galgame.svg" width="48%" alt="Galgame">
 </p>
 
-</details>
+<p align="center">
+  <img src="./assets/tech.svg" width="97%" alt="Tech Stack">
+</p>
+
+<p align="center">
+  <a href="https://space.bilibili.com/34071847"><img src="./assets/btn_bilibili.svg" alt="Bilibili"></a>&nbsp;&nbsp;<a href="https://steamcommunity.com/profiles/76561199058415443/"><img src="./assets/btn_steam.svg" alt="Steam"></a>&nbsp;&nbsp;<a href="mailto:takamiyananaka@outlook.com"><img src="./assets/btn_email.svg" alt="Email"></a>
+</p>
 
 <br>
-
-### 💻 Tech Stack &nbsp;·&nbsp; 🔗 Find me on
-
-<img src="https://img.shields.io/badge/Java-FFB7C5?style=for-the-badge&logo=openjdk&logoColor=white" alt="Java">
-<img src="https://img.shields.io/badge/Python-FF9AA2?style=for-the-badge&logo=python&logoColor=white" alt="Python">
-<img src="https://img.shields.io/badge/TypeScript-FF8FAB?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript">
-<img src="https://img.shields.io/badge/Android-FFB7C5?style=for-the-badge&logo=android&logoColor=white" alt="Android">
-<br>
-<a href="https://space.bilibili.com/34071847"><img src="https://img.shields.io/badge/Bilibili-FFB7C5?style=for-the-badge&logo=bilibili&logoColor=white" alt="Bilibili"></a>
-<a href="https://steamcommunity.com/profiles/76561199058415443/"><img src="https://img.shields.io/badge/Steam-FF8FAB?style=for-the-badge&logo=steam&logoColor=white" alt="Steam"></a>
-<a href="mailto:takamiyananaka@outlook.com"><img src="https://img.shields.io/badge/Email-FF9AA2?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
-
-<br><br>
 
 ✨ 今なら私、とってもお買い得なんだけど・・・どうかな？ ♡
 
